@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>Owner - All Users</title></head>
+<body style="font-family:Arial; padding:20px;">
+    <h1>Owner Dashboard</h1>
+    <h2>Total Users: {{ count }}</h2>
+    <ul>
+        {% for u in users %}
+        <li>{{ u }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
